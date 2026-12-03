@@ -1,5 +1,9 @@
 # Changelog
 
+## 2025.12.03
+
+* changes to both APO (post 2026 shutdown) and LCO after the last remount.
+
 ## 2025.02.24
 
 * Significant recalibrations of FIF, GFA, and robot positions at APO and LCO
