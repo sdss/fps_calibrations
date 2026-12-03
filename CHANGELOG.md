@@ -1,8 +1,8 @@
 # Changelog
 
-## 2025.12.03
+## 2026.12.03
 
-* changes to both APO (post 2026 shutdown) and LCO after the last remount.
+* dither and robot calibration changes to both APO (post 2026 shutdown) and LCO after the last remount.
 
 ## 2025.02.24
 
